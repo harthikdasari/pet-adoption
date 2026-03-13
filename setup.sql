@@ -1,0 +1,20 @@
+CREATE DATABASE IF NOT EXISTS petadoption;
+USE petadoption;
+
+CREATE TABLE IF NOT EXISTS usersdata (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS adoptiondetails (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    number VARCHAR(20) NOT NULL,
+    address TEXT NOT NULL,
+    housingType VARCHAR(50) NOT NULL,
+    experience TEXT NOT NULL,
+    petName VARCHAR(100) NOT NULL
+);

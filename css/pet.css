@@ -1,0 +1,156 @@
+.pet-details-2 {
+    margin-top: 80px;
+    padding: 3rem 0;
+    background-color: white;
+}
+
+.pet-details-grid {
+    display: flex;
+    gap: 40px;
+}
+.pet-info-2{
+    display: flex;
+    flex-direction: column;
+    margin-left: 100px;
+}
+.pet-images {
+    width: 500px;
+}
+
+.main-image {
+    width: 500px;
+    height: 500px;   
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.thumbnail-grid {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.thumbnail {
+    width: 130px;
+    aspect-ratio: 1;
+    border-radius: 0.25rem;
+    overflow: hidden;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.thumbnail:hover {
+    opacity: 1;
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pet-info-2 h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.pet-badges {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.badge {
+    background-color: rgb(240, 240, 240);
+    color: black;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.pet-description {
+    color: rgb(101, 101, 101);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.pet-characteristics {
+    margin-bottom: 2rem;
+}
+
+.pet-characteristics h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.characteristics-grid {
+    display: flex;
+    gap: 2rem;
+}
+
+.characteristic {
+    background-color: rgb(240, 240, 240);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-align: center;
+}
+
+.characteristic-icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.characteristic-label {
+    font-weight: 500;
+}
+
+
+.adoption-info {
+    margin-bottom: 2rem;
+}
+
+.adoption-info h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.adoption-requirements {
+    list-style: none;
+    padding: 0;
+}
+
+.adoption-requirements li {
+    position: relative;
+    padding-left: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: rgb(102, 102, 102);
+}
+
+
+@media (max-width: 768px) {
+    .pet-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pet-images {
+        position: static;
+    }
+
+    .main-image {
+        height: 300px;
+    }
+
+    .pet-info-2 h1 {
+        font-size: 2rem;
+    }
+}
